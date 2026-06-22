@@ -50,8 +50,11 @@ pnpm exec tsc --noEmit
 # 2. Code Quality & Lint Gate
 pnpm run lint
 
+# 3. Run unit tests
+pnpm run test:unit
+
 # 3. Test Automation Gate
-pnpm run test
+pnpm run test:ui
 
 # Agentic Guardrails
 

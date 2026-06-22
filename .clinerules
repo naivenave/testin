@@ -17,5 +17,5 @@ Before writing code, analyze the existing Vite setup and update `PLAN.md` with:
 Before task completion, sequentially run and verify:
 - `pnpm run type-check`
 - `pnpm run lint`
-- `pnpm run test`
+- `pnpm run test:unit`
 - `pnpm run test:ui`
