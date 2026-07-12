@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and Build Outputs
+node_modules
+dist
+dist-ssr
+*.local
+
+# Vite and Tooling Caches (CRUCIAL FOR TOKENS)
+.vite/
+.turbo/
+.nuxt/
+
+# Playwright Browser Automation Garbage
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Cline Extension State
+.clinedata/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

@@ -1,0 +1,21 @@
+# Agentic Frontend Workflow Rules
+
+## 1. Directory Structure Guardrail
+- You are working in a pre-configured Vite + React + TypeScript project.
+- ALL components must be created inside `src/components/`.
+- ALL custom hooks must be created inside `src/hooks/`.
+- ALL types must be created inside `src/types/` or `src/types.ts`.
+- Automation tests go into `tests/`.
+
+## 2. Planning Phase
+Before writing code, analyze the existing Vite setup and update `PLAN.md` with:
+- The exact paths of the files you will create/modify.
+- Edge cases (loading, empty, error states).
+- Verification steps.
+
+## 3. Automated Verification Gates
+Before task completion, sequentially run and verify:
+- `pnpm run type-check`
+- `pnpm run lint`
+- `pnpm run test:unit`
+- `pnpm run test:ui`
