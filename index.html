@@ -1,14 +1,17 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/my-fd-manager/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>jbkbjb</title>
-    <script type="module" crossorigin src="/my-fd-manager/assets/index-CLPeHSwt.js"></script>
-    <link rel="stylesheet" crossorigin href="/my-fd-manager/assets/index-DGNrK5qb.css">
-  <link rel="manifest" href="/my-fd-manager/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/my-fd-manager/registerSW.js"></script></head>
-  <body>
-    <div id="root"></div>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/my-fd-manager/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My FD Manager</title>
+  <script type="module" crossorigin src="/my-fd-manager/assets/index-CLPeHSwt.js"></script>
+  <link rel="stylesheet" crossorigin href="/my-fd-manager/assets/index-DGNrK5qb.css">
+<link rel="manifest" href="/my-fd-manager/manifest.webmanifest"><script id="vite-plugin-pwa:inline-sw">if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/my-fd-manager/sw.js', { scope: '/my-fd-manager/' })})}</script></head>
+
+<body>
+  <div id="root"></div>
+</body>
+
 </html>
