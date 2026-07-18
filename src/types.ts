@@ -1,33 +1,47 @@
-export interface Notification {
+export interface Product {
     id: string;
-    message: string;
-    read: boolean;
-    timestamp: string;
+    name: string;
+    description: string;
+    price: number;
+    imageUrl: string;
+    category: string;
+    brand: string;
 }
 
-export const MOCK_NOTIFICATIONS: Notification[] = [
-    {
-        id: "1",
-        message: "Welcome to your new Notification Center!",
-        read: false,
-        timestamp: "2026-06-20T10:00:00Z",
+export interface Filter {
+    category?: string;
+    brand?: string;
+    minPrice?: number;
+    maxPrice?: number;
+    searchTerm?: string;
+}
+
+export type LayoutType = 'layout-A' | 'layout-B';
+
+export interface LayoutConfig {
+    mainClass: string;
+    navbarClass: string;
+    searchClass: string;
+    filtersClass: string;
+    listingClass: string;
+    bannerClass?: string;
+}
+
+export const layoutConfigs: Record<LayoutType, LayoutConfig> = {
+    'layout-A': {
+        mainClass: 'grid grid-cols-1 md:grid-cols-4 gap-4',
+        navbarClass: 'col-span-full',
+        searchClass: 'col-span-full',
+        filtersClass: 'md:col-span-1',
+        listingClass: 'md:col-span-3',
+        bannerClass: 'col-span-full',
     },
-    {
-        id: "2",
-        message: "You have a new message from Support.",
-        read: false,
-        timestamp: "2026-06-20T10:30:00Z",
+    'layout-B': {
+        mainClass: 'flex flex-col',
+        navbarClass: 'order-1',
+        searchClass: 'order-3',
+        filtersClass: 'order-2',
+        listingClass: 'order-4',
+        bannerClass: 'order-0',
     },
-    {
-        id: "3",
-        message: "Your subscription is expiring soon.",
-        read: true,
-        timestamp: "2026-06-19T15:00:00Z",
-    },
-    {
-        id: "4",
-        message: "New features are available!",
-        read: false,
-        timestamp: "2026-06-20T11:00:00Z",
-    },
-];
+};
